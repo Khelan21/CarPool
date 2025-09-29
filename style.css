@@ -1,0 +1,322 @@
+.banner-title{
+    margin-top: 300px;
+    margin-left: 90px;
+    color:black;
+}
+a{
+    color:#ebf2fa;
+    text-decoration: none;
+  }
+#m1
+{
+    height: 400px;
+    width: 100%;
+}
+.ac{
+    align-items: center;
+    text-align: center;
+}
+.hctext{
+    text-align: center;
+}
+.cardcss{
+    margin-top: 10px;
+}
+.imgcss{
+    padding-top:50px;
+}
+.sideimagetext{
+    width: 100%;
+    background-color: #00aff5;
+}
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+.mapcss{
+    padding-bottom: 2px;
+}
+#header {
+    color: #fff;
+    background: #e74c3c;
+}
+
+#menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li {
+    display: inline-block;
+}
+
+#menu li a {
+    color: #fff;
+    padding: 15px 10px;
+    display: block;
+}
+
+#menu li a:hover {
+    background: #c0392b;
+}
+
+#logo {
+    font-size: 2rem;
+    margin-top: 5px;
+}
+
+.section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.section h2.section-head {
+    color: #000;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section h2.section-head:after {
+    background: #e74e3c;
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    margin: 20px auto;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+#banner {
+    background: url("img/123.jfif") no-repeat 0 0;
+    height: 450px;
+    background-size:cover;
+}
+
+#banner-title h1 {
+    background: rgba(255, 255, 255, 0.8);
+    display: inline-block;
+    padding: 10px;
+    margin: 0;
+}
+
+.banner-title p.lead {
+    color: #fff;
+    background: rgba(231, 76, 60, 0.7);
+}
+
+.banner-title {
+    padding-top: 5rem;
+}
+
+.service-box {
+    text-align: center;
+}
+
+.service-box ion-icon {
+    color: #555ce3;
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+#testimonials {
+    background: url("img/6.jpg") no-repeat 0 0;
+    color: #fff;
+    background-size: cover;
+    padding: 50px 0;
+    position: relative;
+}
+
+#testimonials:before {
+    background: rgba(52, 73, 94, 0.7);
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.testimonial img {
+    border-radius: 50%;
+}
+
+.testimonial p {
+    padding: 10px;
+}
+
+.testimonial img {
+    width: 100%;
+}
+
+.testimonial .author {
+    padding: 10px;
+    text-align: center;
+}
+
+.testimonial .author_company {
+    padding: 5px;
+    text-align: center;
+}
+
+.news-post img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.news-post h3 {
+    font-size: 1.35rem;
+}
+
+.news-post h3 a {
+    color: #e74c3c;
+}
+
+.post-date {
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+
+a.readmore {
+    font-size: 14px;
+    color: #e74c3c;
+}
+
+.post-date ion-icon {
+    padding-left: 5px;
+    font-size: 15px;
+}
+
+.a.readmore ion-icon {
+    padding-left: 5px;
+    font-size: 15px;
+}
+
+.news-post img {
+    height: 200px;
+}
+
+#footer-sidebar {
+    color: #fff;
+    background: #34495e;
+    padding: 20px 0;
+}
+
+.footer-widget h4:after {
+    content: "";
+    background: #fff;
+    display: block;
+    width: 50px;
+    height: 2px;
+    margin: 5px 0;
+}
+
+.footer-widget a {
+    color: #fff;
+}
+
+.latest-news {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.latest-news li {
+    margin-bottom: 3px;
+}
+
+.latest-news li ion-icon {
+    padding-right: 5px;
+}
+
+#footer {
+    color: #fff;
+    background: #2c3e50;
+    padding: 10px 0;
+}
+
+#social-icons {
+    list-style: none;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+#social-icons li {
+    display: inline-block;
+    padding-left: 5px;
+}
+
+#social-icons li a {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .testimonial {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .footer-widget {
+        margin-bottom: 20px;
+    }
+
+    #footer {
+        text-align: center;
+    }
+
+    #social-icons {
+        margin-top: 10px;
+    }
+
+    #logo {
+        text-align: center;
+        margin-top: 10px 0;
+    }
+
+    #menu {
+        text-align: center;
+    }
+
+    .service-box {
+        margin-bottom: 30px;
+    }
+
+    .section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .banner-title {
+        padding-top: 0;
+    }
+
+    .banner-title h1 {
+        font-size: 1.7rem;
+    }
+}
+.fb-icon:hover{
+    font-size: 32px;
+    color: rgb(91, 91, 229);
+}
+.twt-icon:hover{
+    font-size: 32px;
+    color: rgb(8,160,233);
+}
+.li-icon:hover{
+    font-size: 32px;
+    color: rgb(0,119,181);
+}
+.insta-icon:hover{
+    font-size: 32px;
+    color: rgb(222, 109, 160);
+}
+
+@media (max-width:992px) {
+    .news-post {
+        margin-bottom: 30px;
+    }
+}
